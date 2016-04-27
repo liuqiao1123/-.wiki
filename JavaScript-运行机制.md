@@ -1,8 +1,4 @@
-Welcome to the - wiki!
-JavaScript 运行机制详解：再谈Event Loop
-作者： 阮一峰``
-日期： 2014年10月 8日
-一年前，我写了一篇《什么是 Event Loop？》，谈了我对Event Loop的理解。
+
 上个月，我偶然看到了Philip Roberts的演讲《Help, I'm stuck in an event-loop》。这才尴尬地发现，自己的理解是错的。我决定重写这个题目，详细、完整、正确地描述JavaScript引擎的内部运行机制。下面就是我的重写。
 进入正文之前，插播一条消息。我的新书《ECMAScript 6入门》出版了（版权页，内页1，内页2），铜版纸全彩印刷，非常精美，还附有索引（当然价格也比同类书籍略贵一点点）。预览和购买点击这里。
 cover
